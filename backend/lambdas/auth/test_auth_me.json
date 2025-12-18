@@ -1,0 +1,10 @@
+{
+  "requestContext": {
+    "authorizer": {
+      "claims": {
+        "sub": "8103ed0a-70e1-702b-065c-9f237f30f843",
+        "email": "chaudharinasi@gmail.com"
+      }
+    }
+  }
+}
